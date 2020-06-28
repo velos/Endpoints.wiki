@@ -28,8 +28,14 @@ case invalidQuery(named: String, type: Any.Type)
 case invalidForm(named: String, type: Any.Type)
 ```
 
-### `invalidBodyParameter`
+### `invalidHeader`
 
 ``` swift
-case invalidBodyParameter
+case invalidHeader(named: String, type: Any.Type)
+```
+
+### `invalidBody`
+
+``` swift
+case invalidBody(: Error)
 ```

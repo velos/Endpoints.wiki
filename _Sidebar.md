@@ -1,22 +1,26 @@
 <details>
 <summary>Types</summary>
 
-  - [Empty](/Empty)
+  - [EmptyResponse](/EmptyResponse)
   - [Endpoint](/Endpoint)
   - [EndpointError](/EndpointError)
+  - [EndpointTaskError](/EndpointTaskError)
+  - [HeaderCategory](/HeaderCategory)
+  - [HeaderField](/HeaderField)
+  - [Headers](/Headers)
   - [Method](/Method)
   - [Parameter](/Parameter)
   - [PathTemplate](/PathTemplate)
-  - [PathTemplate.StringInterpolation](/PathTemplate_StringInterpolation)
+  - [PathTemplate.StringInterpolation](/PathTemplate.StringInterpolation)
 
 </details>
 
 <details>
 <summary>Protocols</summary>
 
+  - [DecoderType](/DecoderType)
+  - [EncoderType](/EncoderType)
   - [EnvironmentType](/EnvironmentType)
-  - [JSONDecoderProvider](/JSONDecoderProvider)
-  - [JSONEncoderProvider](/JSONEncoderProvider)
   - [ParameterRepresentable](/ParameterRepresentable)
   - [PathRepresentable](/PathRepresentable)
   - [RequestDataType](/RequestDataType)

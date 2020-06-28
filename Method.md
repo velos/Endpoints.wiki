@@ -1,5 +1,7 @@
 # Method
 
+The HTTP Method
+
 ``` swift
 public enum Method
 ```
