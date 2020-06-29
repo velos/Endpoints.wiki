@@ -23,7 +23,7 @@
   - [EnvironmentType](/EnvironmentType)
   - [ParameterRepresentable](/ParameterRepresentable)
   - [PathRepresentable](/PathRepresentable)
-  - [RequestDataType](/RequestDataType)
+  - [RequestType](/RequestType)
 
 </details>
 

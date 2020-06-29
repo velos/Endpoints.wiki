@@ -1,7 +1,7 @@
 # Endpoint
 
 ``` swift
-public struct Endpoint<T: RequestDataType>
+public struct Endpoint<T: RequestType>
 ```
 
 ## Initializers
@@ -56,19 +56,6 @@ let headers: [Headers: HeaderField<T.Headers>]
 ```
 
 ## Methods
-
-### `request(in:for:)`
-
-Generates a `URLRequest` given the associated request value. Throws an `EndpointError` if the request is invalid.
-
-``` swift
-public func request(in environment: EnvironmentType, for request: T) throws -> URLRequest
-```
-
-#### Parameters
-
-  - environment: - environment: The environment in which to create the request
-  - request: - request: The associated request value to use to fill in call-time pieces of the Endpoint
 
 ### `response(data:response:error:)`
 
