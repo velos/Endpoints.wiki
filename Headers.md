@@ -22,8 +22,8 @@ public init(name: String, category: HeaderCategory = .general)
 
 #### Parameters
 
-  - name: - name: The name of the Header. Example: "Accept-Language"
-  - category: - category: The category of the header. Defaults to `.general`
+  - name: The name of the Header. Example: "Accept-Language"
+  - category: The category of the header. Defaults to `.general`
 
 ### `init(stringLiteral:)`
 
@@ -35,13 +35,13 @@ public init(stringLiteral value: StringLiteralType)
 
 #### Parameters
 
-  - value: - value: \<\#value description\#\>
+  - value: \<\#value description\#\>
 
 ## Properties
 
 ### `name`
 
-The name of the header. Example: "Accept-Language"
+The name of the header. Example:​ "Accept-Language"
 
 ``` swift
 let name: String
@@ -50,13 +50,15 @@ let name: String
 ### `category`
 
 The category of the header.
-See: https://www.w3.org/Protocols/rfc2616/rfc2616-sec4.html\#sec4.2
+See:​ https:​//www.w3.org/Protocols/rfc2616/rfc2616-sec4.html\#sec4.2
 
 ``` swift
 let category: HeaderCategory
 ```
 
 ### `accept`
+
+See [Accept](https:​//developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept) header documentation.
 
 ``` swift
 let accept

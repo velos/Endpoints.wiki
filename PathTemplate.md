@@ -38,45 +38,7 @@ public init(stringLiteral: String)
 public init(stringInterpolation: StringInterpolation)
 ```
 
-## Properties
-
-### `pathComponents`
-
-``` swift
-var pathComponents: [RepresentableInfo]
-```
-
-### `keyPathComponents`
-
-``` swift
-var keyPathComponents: [(Int, PartialKeyPath<T>, Bool)]
-```
-
-### `currentIndex`
-
-``` swift
-var currentIndex: Int
-```
-
 ## Methods
-
-### `append(path:indexOverride:includesSlash:)`
-
-``` swift
-mutating func append(path: PathRepresentable, indexOverride: Int? = nil, includesSlash: Bool = true)
-```
-
-### `append(keyPath:indexOverride:includesSlash:)`
-
-``` swift
-mutating func append(keyPath: PartialKeyPath<T>, indexOverride: Int? = nil, includesSlash: Bool = true)
-```
-
-### `append(template:)`
-
-``` swift
-mutating func append(template: PathTemplate<T>)
-```
 
 ### `path(with:)`
 

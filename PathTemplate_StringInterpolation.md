@@ -16,14 +16,6 @@ public struct StringInterpolation: StringInterpolationProtocol
 public init(literalCapacity: Int, interpolationCount: Int)
 ```
 
-## Properties
-
-### `path`
-
-``` swift
-var path: PathTemplate<T>
-```
-
 ## Methods
 
 ### `appendLiteral(_:)`

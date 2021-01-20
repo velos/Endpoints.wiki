@@ -6,7 +6,7 @@ public protocol EnvironmentType
 
 ## Requirements
 
-## baseUrl
+### baseUrl
 
 The baseUrl of the Environment
 
@@ -14,7 +14,7 @@ The baseUrl of the Environment
 var baseUrl: URL
 ```
 
-## requestProcessor
+### requestProcessor
 
 Processes the built URLRequest right before sending in order to attach any Environment related authentication or data to the outbound request
 

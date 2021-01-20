@@ -8,7 +8,7 @@ public protocol ParameterRepresentable
 
 ## Requirements
 
-## parameterValue
+### parameterValue
 
 Returns a path safe version for use in query parameters
 

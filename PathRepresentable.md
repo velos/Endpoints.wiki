@@ -6,7 +6,7 @@ public protocol PathRepresentable
 
 ## Requirements
 
-## pathSafe
+### pathSafe
 
 A path-safe version of the value, suitable for a URL path
 
