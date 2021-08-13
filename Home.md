@@ -3,18 +3,18 @@
   - [EndpointError](https://github.com/velos/Endpoints/wiki/EndpointError)
   - [Parameter](https://github.com/velos/Endpoints/wiki/Parameter)
   - [HeaderField](https://github.com/velos/Endpoints/wiki/HeaderField)
-  - [EmptyResponse](https://github.com/velos/Endpoints/wiki/EmptyResponse):
-    A placeholder type for representing empty encodable or decodable Body values and ErrorResponse values.
   - [Method](https://github.com/velos/Endpoints/wiki/Method):
     The HTTP Method
-  - [Endpoint](https://github.com/velos/Endpoints/wiki/Endpoint)
   - [EndpointTaskError](https://github.com/velos/Endpoints/wiki/EndpointTaskError):
     A error when creating or requesting an Endpoint
-  - [Headers](https://github.com/velos/Endpoints/wiki/Headers):
-    An HTTP header name and category
   - [HeaderCategory](https://github.com/velos/Endpoints/wiki/HeaderCategory):
     The Header category.
     See: https://www.w3.org/Protocols/rfc2616/rfc2616-sec4.html\#sec4.2
+  - [EmptyResponse](https://github.com/velos/Endpoints/wiki/EmptyResponse):
+    A placeholder type for representing empty encodable or decodable Body values and ErrorResponse values.
+  - [Endpoint](https://github.com/velos/Endpoints/wiki/Endpoint)
+  - [Headers](https://github.com/velos/Endpoints/wiki/Headers):
+    An HTTP header name and category
   - [PathTemplate](https://github.com/velos/Endpoints/wiki/PathTemplate):
     A template representing a URL path
   - [PathTemplate.StringInterpolation](https://github.com/velos/Endpoints/wiki/PathTemplate_StringInterpolation)
@@ -31,9 +31,14 @@
     A type that can be converted for use on the value of a Parameter
   - [PathRepresentable](https://github.com/velos/Endpoints/wiki/PathRepresentable)
 
-# Operators
+# Extensions
 
-  - [+(lhs:​rhs:​)](https://github.com/velos/Endpoints/wiki/+\(lhs:rhs:\))
-  - [+(lhs:​rhs:​)](https://github.com/velos/Endpoints/wiki/+\(lhs:rhs:\))
-  - [+(lhs:​rhs:​)](https://github.com/velos/Endpoints/wiki/+\(lhs:rhs:\))
-  - [+(lhs:​rhs:​)](https://github.com/velos/Endpoints/wiki/+\(lhs:rhs:\))
+  - [Array](https://github.com/velos/Endpoints/wiki/Array)
+  - [Bool](https://github.com/velos/Endpoints/wiki/Bool)
+  - [Date](https://github.com/velos/Endpoints/wiki/Date)
+  - [Double](https://github.com/velos/Endpoints/wiki/Double)
+  - [Int](https://github.com/velos/Endpoints/wiki/Int)
+  - [Optional](https://github.com/velos/Endpoints/wiki/Optional)
+  - [String](https://github.com/velos/Endpoints/wiki/String)
+  - [TimeZone](https://github.com/velos/Endpoints/wiki/TimeZone)
+  - [URLSession](https://github.com/velos/Endpoints/wiki/URLSession)

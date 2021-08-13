@@ -1,7 +1,7 @@
 # HeaderField
 
 ``` swift
-public enum HeaderField<T>
+public enum HeaderField<T> 
 ```
 
 ## Enumeration Cases

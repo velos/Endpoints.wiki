@@ -4,17 +4,143 @@ The `Response` is an associated type which defines the response from the server.
 An `ErrorResponse` type can be associated to define what value conforming to `Decodable` to use when parsing an error response from the server. This can be useful if your server returns a different JSON structure when there's an error versus a success. Often in a project, this can be defined globally and `typealias` can be used to associate this global type on all `RequestType`s.
 
 ``` swift
-public protocol RequestType
+public protocol RequestType 
+```
+
+## Default Implementations
+
+### `urlRequest(in:)`
+
+Generates a `URLRequest` given the associated request value.
+
+``` swift
+public func urlRequest(in environment: EnvironmentType) throws -> URLRequest 
+```
+
+#### Parameters
+
+  - environment: The environment in which to create the request
+
+#### Throws
+
+An `EndpointError` which describes the error filling in data to the associated `Endpoint`.
+
+#### Returns
+
+A `URLRequest` ready for requesting with all values from `self` filled in according to the associated `Endpoint`.
+
+### `body`
+
+``` swift
+var body: Body 
+```
+
+### `pathComponents`
+
+``` swift
+var pathComponents: PathComponents 
+```
+
+### `parameters`
+
+``` swift
+var parameters: Parameters 
+```
+
+### `headerValues`
+
+``` swift
+var headerValues: HeaderValues 
+```
+
+### `responseDecoder`
+
+``` swift
+static var responseDecoder: ResponseDecoder 
+```
+
+### `errorDecoder`
+
+``` swift
+static var errorDecoder: ErrorDecoder 
+```
+
+### `bodyEncoder`
+
+``` swift
+static var bodyEncoder: BodyEncoder 
+```
+
+### `TaskError`
+
+Shorthand for an `EndpointTaskError` with the request's generic `ErrorResponse`
+
+``` swift
+public typealias TaskError = EndpointTaskError<ErrorResponse>
 ```
 
 ## Requirements
+
+### Response
+
+``` swift
+associatedtype Response
+```
+
+### ErrorResponse
+
+``` swift
+associatedtype ErrorResponse: Decodable = EmptyResponse
+```
+
+### Body
+
+``` swift
+associatedtype Body: Encodable = EmptyResponse
+```
+
+### PathComponents
+
+``` swift
+associatedtype PathComponents = Void
+```
+
+### Parameters
+
+``` swift
+associatedtype Parameters = Void
+```
+
+### HeaderValues
+
+``` swift
+associatedtype HeaderValues = Void
+```
+
+### BodyEncoder
+
+``` swift
+associatedtype BodyEncoder: EncoderType = JSONEncoder
+```
+
+### ErrorDecoder
+
+``` swift
+associatedtype ErrorDecoder: DecoderType = JSONDecoder
+```
+
+### ResponseDecoder
+
+``` swift
+associatedtype ResponseDecoder: DecoderType = JSONDecoder
+```
 
 ### body
 
 The instance of the associated `Body` type. Must be `Encodable`.
 
 ``` swift
-var body: Body
+var body: Body 
 ```
 
 ### pathComponents
@@ -23,7 +149,7 @@ The instance of the associated `PathComponents` type. Used for filling in reques
 If none are necessary, this can be `Void`
 
 ``` swift
-var pathComponents: PathComponents
+var pathComponents: PathComponents 
 ```
 
 ### parameters
@@ -31,7 +157,7 @@ var pathComponents: PathComponents
 The instance of the associated `Parameters` type. Used for filling in request data into the query and form parameters of the endpoint.
 
 ``` swift
-var parameters: Parameters
+var parameters: Parameters 
 ```
 
 ### headerValues
@@ -39,7 +165,7 @@ var parameters: Parameters
 The instance of the associated `Headers` type. Used for filling in request data into the headers of the endpoint.
 
 ``` swift
-var headerValues: HeaderValues
+var headerValues: HeaderValues 
 ```
 
 ### bodyEncoder
@@ -47,7 +173,7 @@ var headerValues: HeaderValues
 The decoder instance to use when decoding the associated `Body` type
 
 ``` swift
-var bodyEncoder: BodyEncoder
+static var bodyEncoder: BodyEncoder 
 ```
 
 ### errorDecoder
@@ -55,7 +181,7 @@ var bodyEncoder: BodyEncoder
 The decoder instance to use when decoding the associated `ErrorResponse` type
 
 ``` swift
-var errorDecoder: ErrorDecoder
+static var errorDecoder: ErrorDecoder 
 ```
 
 ### responseDecoder
@@ -63,11 +189,11 @@ var errorDecoder: ErrorDecoder
 The decoder instance to use when decoding the associated `Response` type
 
 ``` swift
-var responseDecoder: ResponseDecoder
+static var responseDecoder: ResponseDecoder 
 ```
 
 ### endpoint
 
 ``` swift
-var endpoint: Endpoint<Self>
+static var endpoint: Endpoint<Self> 
 ```

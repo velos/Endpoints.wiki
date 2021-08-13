@@ -1,7 +1,7 @@
 # Parameter
 
 ``` swift
-public enum Parameter<T>
+public enum Parameter<T> 
 ```
 
 ## Enumeration Cases
@@ -9,23 +9,23 @@ public enum Parameter<T>
 ### `form`
 
 ``` swift
-case form(: String, path: PartialKeyPath<T>)
+case form(String, path: PartialKeyPath<T>)
 ```
 
 ### `formValue`
 
 ``` swift
-case formValue(: String, value: PathRepresentable)
+case formValue(String, value: PathRepresentable)
 ```
 
 ### `query`
 
 ``` swift
-case query(: String, path: PartialKeyPath<T>)
+case query(String, path: PartialKeyPath<T>)
 ```
 
 ### `queryValue`
 
 ``` swift
-case queryValue(: String, value: PathRepresentable)
+case queryValue(String, value: PathRepresentable)
 ```

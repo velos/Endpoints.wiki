@@ -1,7 +1,7 @@
 # EndpointError
 
 ``` swift
-public enum EndpointError
+public enum EndpointError: Error 
 ```
 
 ## Inheritance
@@ -37,5 +37,5 @@ case invalidHeader(named: String, type: Any.Type)
 ### `invalidBody`
 
 ``` swift
-case invalidBody(: Error)
+case invalidBody(Error)
 ```

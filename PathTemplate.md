@@ -3,7 +3,7 @@
 A template representing a URL path
 
 ``` swift
-public struct PathTemplate<T>
+public struct PathTemplate<T> 
 ```
 
 ## Inheritance
@@ -23,19 +23,19 @@ public typealias StringLiteralType = String
 ### `init()`
 
 ``` swift
-public init()
+public init() 
 ```
 
 ### `init(stringLiteral:)`
 
 ``` swift
-public init(stringLiteral: String)
+public init(stringLiteral: String) 
 ```
 
 ### `init(stringInterpolation:)`
 
 ``` swift
-public init(stringInterpolation: StringInterpolation)
+public init(stringInterpolation: StringInterpolation) 
 ```
 
 ## Methods
@@ -43,5 +43,5 @@ public init(stringInterpolation: StringInterpolation)
 ### `path(with:)`
 
 ``` swift
-public func path(with value: T) -> String
+public func path(with value: T) -> String 
 ```

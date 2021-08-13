@@ -1,7 +1,7 @@
 # PathTemplate.StringInterpolation
 
 ``` swift
-public struct StringInterpolation: StringInterpolationProtocol
+public struct StringInterpolation: StringInterpolationProtocol 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct StringInterpolation: StringInterpolationProtocol
 ### `init(literalCapacity:interpolationCount:)`
 
 ``` swift
-public init(literalCapacity: Int, interpolationCount: Int)
+public init(literalCapacity: Int, interpolationCount: Int) 
 ```
 
 ## Methods
@@ -21,11 +21,11 @@ public init(literalCapacity: Int, interpolationCount: Int)
 ### `appendLiteral(_:)`
 
 ``` swift
-mutating public func appendLiteral(_ literal: String)
+mutating public func appendLiteral(_ literal: String) 
 ```
 
 ### `appendInterpolation(path:includesSlash:)`
 
 ``` swift
-mutating public func appendInterpolation<U: PathRepresentable>(path value: KeyPath<T, U>, includesSlash: Bool = true)
+mutating public func appendInterpolation<U: PathRepresentable>(path value: KeyPath<T, U>, includesSlash: Bool = true) 
 ```

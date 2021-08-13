@@ -1,7 +1,7 @@
 # EncoderType
 
 ``` swift
-public protocol EncoderType
+public protocol EncoderType 
 ```
 
 ## Requirements

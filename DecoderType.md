@@ -1,7 +1,7 @@
 # DecoderType
 
 ``` swift
-public protocol DecoderType
+public protocol DecoderType 
 ```
 
 ## Requirements

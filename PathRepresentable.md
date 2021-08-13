@@ -1,7 +1,7 @@
 # PathRepresentable
 
 ``` swift
-public protocol PathRepresentable
+public protocol PathRepresentable 
 ```
 
 ## Requirements
@@ -11,5 +11,5 @@ public protocol PathRepresentable
 A path-safe version of the value, suitable for a URL path
 
 ``` swift
-var pathSafe: String
+var pathSafe: String 
 ```

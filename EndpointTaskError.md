@@ -3,7 +3,7 @@
 A error when creating or requesting an Endpoint
 
 ``` swift
-public enum EndpointTaskError<ErrorResponseType>
+public enum EndpointTaskError<ErrorResponseType>: Error 
 ```
 
 ## Inheritance
@@ -15,13 +15,13 @@ public enum EndpointTaskError<ErrorResponseType>
 ### `endpointError`
 
 ``` swift
-case endpointError(: EndpointError)
+case endpointError(EndpointError)
 ```
 
 ### `responseParseError`
 
 ``` swift
-case responseParseError(: Error)
+case responseParseError(Error)
 ```
 
 ### `unexpectedResponse`
@@ -39,13 +39,13 @@ case errorResponse(code: Int, response: ErrorResponseType)
 ### `errorResponseParseError`
 
 ``` swift
-case errorResponseParseError(: Error)
+case errorResponseParseError(Error)
 ```
 
 ### `urlLoadError`
 
 ``` swift
-case urlLoadError(: Error)
+case urlLoadError(Error)
 ```
 
 ### `internetConnectionOffline`

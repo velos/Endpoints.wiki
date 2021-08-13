@@ -28,8 +28,16 @@
 </details>
 
 <details>
-<summary>Operators</summary>
+<summary>Extensions</summary>
 
-  - [+(lhs:rhs:)](https://github.com/velos/Endpoints/wiki/+\(lhs:rhs:\))
+  - [Array](https://github.com/velos/Endpoints/wiki/Array)
+  - [Bool](https://github.com/velos/Endpoints/wiki/Bool)
+  - [Date](https://github.com/velos/Endpoints/wiki/Date)
+  - [Double](https://github.com/velos/Endpoints/wiki/Double)
+  - [Int](https://github.com/velos/Endpoints/wiki/Int)
+  - [Optional](https://github.com/velos/Endpoints/wiki/Optional)
+  - [String](https://github.com/velos/Endpoints/wiki/String)
+  - [TimeZone](https://github.com/velos/Endpoints/wiki/TimeZone)
+  - [URLSession](https://github.com/velos/Endpoints/wiki/URLSession)
 
 </details>

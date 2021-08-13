@@ -3,7 +3,7 @@
 A type that can be converted for use on the value of a Parameter
 
 ``` swift
-public protocol ParameterRepresentable
+public protocol ParameterRepresentable 
 ```
 
 ## Requirements
@@ -13,5 +13,5 @@ public protocol ParameterRepresentable
 Returns a path safe version for use in query parameters
 
 ``` swift
-var parameterValue: String?
+var parameterValue: String? 
 ```

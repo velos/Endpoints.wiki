@@ -3,7 +3,7 @@
 The HTTP Method
 
 ``` swift
-public enum Method
+public enum Method 
 ```
 
 ## Enumeration Cases
@@ -67,5 +67,5 @@ case connect
 ### `methodString`
 
 ``` swift
-var methodString: String
+public var methodString: String 
 ```

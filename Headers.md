@@ -3,7 +3,7 @@
 An HTTP header name and category
 
 ``` swift
-public struct Headers: Hashable, ExpressibleByStringLiteral
+public struct Headers: Hashable, ExpressibleByStringLiteral 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public struct Headers: Hashable, ExpressibleByStringLiteral
 Initializes a Headers instance with the name and a category.
 
 ``` swift
-public init(name: String, category: HeaderCategory = .general)
+public init(name: String, category: HeaderCategory = .general) 
 ```
 
 #### Parameters
@@ -30,7 +30,7 @@ public init(name: String, category: HeaderCategory = .general)
 Initializes a Headers instance with the name of the header as a string literal. The category defaults to `.general`
 
 ``` swift
-public init(stringLiteral value: StringLiteralType)
+public init(stringLiteral value: StringLiteralType) 
 ```
 
 #### Parameters
@@ -44,7 +44,7 @@ public init(stringLiteral value: StringLiteralType)
 The name of the header. Example:​ "Accept-Language"
 
 ``` swift
-let name: String
+public let name: String
 ```
 
 ### `category`
@@ -53,7 +53,7 @@ The category of the header.
 See:​ https:​//www.w3.org/Protocols/rfc2616/rfc2616-sec4.html\#sec4.2
 
 ``` swift
-let category: HeaderCategory
+public let category: HeaderCategory
 ```
 
 ### `accept`
@@ -61,305 +61,305 @@ let category: HeaderCategory
 See [Accept](https:​//developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept) header documentation.
 
 ``` swift
-let accept
+public static let accept 
 ```
 
 ### `acceptCharset`
 
 ``` swift
-let acceptCharset
+public static let acceptCharset 
 ```
 
 ### `acceptEncoding`
 
 ``` swift
-let acceptEncoding
+public static let acceptEncoding 
 ```
 
 ### `acceptLanguage`
 
 ``` swift
-let acceptLanguage
+public static let acceptLanguage 
 ```
 
 ### `authorization`
 
 ``` swift
-let authorization
+public static let authorization 
 ```
 
 ### `expect`
 
 ``` swift
-let expect
+public static let expect 
 ```
 
 ### `from`
 
 ``` swift
-let from
+public static let from 
 ```
 
 ### `host`
 
 ``` swift
-let host
+public static let host 
 ```
 
 ### `ifMatch`
 
 ``` swift
-let ifMatch
+public static let ifMatch 
 ```
 
 ### `ifModifiedSince`
 
 ``` swift
-let ifModifiedSince
+public static let ifModifiedSince 
 ```
 
 ### `ifNoneMatch`
 
 ``` swift
-let ifNoneMatch
+public static let ifNoneMatch 
 ```
 
 ### `ifRange`
 
 ``` swift
-let ifRange
+public static let ifRange 
 ```
 
 ### `ifUnmodifiedSince`
 
 ``` swift
-let ifUnmodifiedSince
+public static let ifUnmodifiedSince 
 ```
 
 ### `maxForwards`
 
 ``` swift
-let maxForwards
+public static let maxForwards 
 ```
 
 ### `proxyAuthorization`
 
 ``` swift
-let proxyAuthorization
+public static let proxyAuthorization 
 ```
 
 ### `range`
 
 ``` swift
-let range
+public static let range 
 ```
 
 ### `referer`
 
 ``` swift
-let referer
+public static let referer 
 ```
 
 ### `te`
 
 ``` swift
-let te
+public static let te 
 ```
 
 ### `userAgent`
 
 ``` swift
-let userAgent
+public static let userAgent 
 ```
 
 ### `allow`
 
 ``` swift
-let allow
+public static let allow 
 ```
 
 ### `contentEncoding`
 
 ``` swift
-let contentEncoding
+public static let contentEncoding 
 ```
 
 ### `contentLanguage`
 
 ``` swift
-let contentLanguage
+public static let contentLanguage 
 ```
 
 ### `contentLength`
 
 ``` swift
-let contentLength
+public static let contentLength 
 ```
 
 ### `contentLocation`
 
 ``` swift
-let contentLocation
+public static let contentLocation 
 ```
 
 ### `contentMD5`
 
 ``` swift
-let contentMD5
+public static let contentMD5 
 ```
 
 ### `contentRange`
 
 ``` swift
-let contentRange
+public static let contentRange 
 ```
 
 ### `contentType`
 
 ``` swift
-let contentType
+public static let contentType 
 ```
 
 ### `expires`
 
 ``` swift
-let expires
+public static let expires 
 ```
 
 ### `lastModified`
 
 ``` swift
-let lastModified
+public static let lastModified 
 ```
 
 ### `cacheControl`
 
 ``` swift
-let cacheControl
+public static let cacheControl 
 ```
 
 ### `connection`
 
 ``` swift
-let connection
+public static let connection 
 ```
 
 ### `date`
 
 ``` swift
-let date
+public static let date 
 ```
 
 ### `pragma`
 
 ``` swift
-let pragma
+public static let pragma 
 ```
 
 ### `trailer`
 
 ``` swift
-let trailer
+public static let trailer 
 ```
 
 ### `transferEncoding`
 
 ``` swift
-let transferEncoding
+public static let transferEncoding 
 ```
 
 ### `upgrade`
 
 ``` swift
-let upgrade
+public static let upgrade 
 ```
 
 ### `via`
 
 ``` swift
-let via
+public static let via 
 ```
 
 ### `warning`
 
 ``` swift
-let warning
+public static let warning 
 ```
 
 ### `keepAlive`
 
 ``` swift
-let keepAlive
+public static let keepAlive 
 ```
 
 ### `cookie`
 
 ``` swift
-let cookie
+public static let cookie 
 ```
 
 ### `setCookie`
 
 ``` swift
-let setCookie
+public static let setCookie 
 ```
 
 ### `clearSiteData`
 
 ``` swift
-let clearSiteData
+public static let clearSiteData 
 ```
 
 ### `acceptRanges`
 
 ``` swift
-let acceptRanges
+public static let acceptRanges 
 ```
 
 ### `age`
 
 ``` swift
-let age
+public static let age 
 ```
 
 ### `eTag`
 
 ``` swift
-let eTag
+public static let eTag 
 ```
 
 ### `location`
 
 ``` swift
-let location
+public static let location 
 ```
 
 ### `proxyAuthenticate`
 
 ``` swift
-let proxyAuthenticate
+public static let proxyAuthenticate 
 ```
 
 ### `retryAfter`
 
 ``` swift
-let retryAfter
+public static let retryAfter 
 ```
 
 ### `server`
 
 ``` swift
-let server
+public static let server 
 ```
 
 ### `vary`
 
 ``` swift
-let vary
+public static let vary 
 ```
 
 ### `wwwAuthenticate`
 
 ``` swift
-let wwwAuthenticate
+public static let wwwAuthenticate 
 ```
