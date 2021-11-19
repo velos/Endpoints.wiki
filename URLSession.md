@@ -2,57 +2,6 @@
 
 ## Methods
 
-### `endpointPublisher(in:with:)`
-
-Creates a publisher and starts the request for the given Endpoint. This function does not expect a result value from the endpoint.
-
-``` swift
-public func endpointPublisher<T: RequestType>(in environment: EnvironmentType, with request: T) -> AnyPublisher<T.Response, T.TaskError> where T.Response == Void 
-```
-
-#### Parameters
-
-  - environment: The environment with which to make the request
-  - request: The request data to insert into the Endpoint
-
-#### Returns
-
-A Publisher which fetches the Endpoints contents. Any failures when creating the request are sent as errors in the Publisher
-
-### `endpointPublisher(in:with:)`
-
-Creates a publisher and starts the request for the given Endpoint. This function expects a result value of `Data`.
-
-``` swift
-public func endpointPublisher<T: RequestType>(in environment: EnvironmentType, with request: T) -> AnyPublisher<T.Response, T.TaskError> where T.Response == Data 
-```
-
-#### Parameters
-
-  - environment: The environment with which to make the request
-  - request: The request data to insert into the Endpoint
-
-#### Returns
-
-A Publisher which fetches the Endpoints contents. Any failures when creating the request are sent as errors in the Publisher
-
-### `endpointPublisher(in:with:)`
-
-Creates a publisher and starts the request for the given Endpoint. This function expects a result value which is `Decodable`.
-
-``` swift
-public func endpointPublisher<T: RequestType>(in environment: EnvironmentType, with request: T) -> AnyPublisher<T.Response, T.TaskError> where T.Response: Decodable 
-```
-
-#### Parameters
-
-  - environment: The environment with which to make the request
-  - request: The request data to insert into the Endpoint
-
-#### Returns
-
-A Publisher which fetches the Endpoints contents. Any failures when creating the request are sent as errors in the Publisher
-
 ### `endpointTask(in:with:completion:)`
 
 Creates a session data task using the Endpoint associated with the passed in request on the passed in environment.
@@ -124,3 +73,54 @@ Throws an `EndpointTaskError` of `.endpointError(EndpointError)` if there is an 
 #### Returns
 
 The new session data task.
+
+### `endpointPublisher(in:with:)`
+
+Creates a publisher and starts the request for the given Endpoint. This function does not expect a result value from the endpoint.
+
+``` swift
+public func endpointPublisher<T: RequestType>(in environment: EnvironmentType, with request: T) -> AnyPublisher<T.Response, T.TaskError> where T.Response == Void 
+```
+
+#### Parameters
+
+  - environment: The environment with which to make the request
+  - request: The request data to insert into the Endpoint
+
+#### Returns
+
+A Publisher which fetches the Endpoints contents. Any failures when creating the request are sent as errors in the Publisher
+
+### `endpointPublisher(in:with:)`
+
+Creates a publisher and starts the request for the given Endpoint. This function expects a result value of `Data`.
+
+``` swift
+public func endpointPublisher<T: RequestType>(in environment: EnvironmentType, with request: T) -> AnyPublisher<T.Response, T.TaskError> where T.Response == Data 
+```
+
+#### Parameters
+
+  - environment: The environment with which to make the request
+  - request: The request data to insert into the Endpoint
+
+#### Returns
+
+A Publisher which fetches the Endpoints contents. Any failures when creating the request are sent as errors in the Publisher
+
+### `endpointPublisher(in:with:)`
+
+Creates a publisher and starts the request for the given Endpoint. This function expects a result value which is `Decodable`.
+
+``` swift
+public func endpointPublisher<T: RequestType>(in environment: EnvironmentType, with request: T) -> AnyPublisher<T.Response, T.TaskError> where T.Response: Decodable 
+```
+
+#### Parameters
+
+  - environment: The environment with which to make the request
+  - request: The request data to insert into the Endpoint
+
+#### Returns
+
+A Publisher which fetches the Endpoints contents. Any failures when creating the request are sent as errors in the Publisher

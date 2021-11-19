@@ -21,25 +21,25 @@ case endpointError(EndpointError)
 ### `responseParseError`
 
 ``` swift
-case responseParseError(Error)
+case responseParseError(data: Data, error: Error)
 ```
 
 ### `unexpectedResponse`
 
 ``` swift
-case unexpectedResponse(code: Int)
+case unexpectedResponse(httpResponse: HTTPURLResponse)
 ```
 
 ### `errorResponse`
 
 ``` swift
-case errorResponse(code: Int, response: ErrorResponseType)
+case errorResponse(httpResponse: HTTPURLResponse, response: ErrorResponseType)
 ```
 
 ### `errorResponseParseError`
 
 ``` swift
-case errorResponseParseError(Error)
+case errorResponseParseError(httpResponse: HTTPURLResponse, data: Data, error: Error)
 ```
 
 ### `urlLoadError`
